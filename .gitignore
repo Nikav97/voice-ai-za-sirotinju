@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual environment
+.venv/
+
+# Airflow logs
+logs/
+
+# ChromaDB storage
+chroma_store/
+
+# Environment variables
+.env
+
+# Streamlit cache
+.streamlit/
